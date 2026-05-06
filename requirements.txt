@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+google-cloud-storage==2.18.2
+google-cloud-bigquery==3.25.0
+google-cloud-aiplatform==1.70.0
+chromadb==1.5.5
+google-cloud-firestore
